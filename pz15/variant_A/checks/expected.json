@@ -1,0 +1,18 @@
+{
+  "current": {
+    "rows": 8,
+    "done": 5,
+    "amount": 16.0,
+    "done_label": "Закрыто",
+    "amount_label": "Часов",
+    "source": "data/requests_current.csv"
+  },
+  "archive": {
+    "rows": 6,
+    "done": 3,
+    "amount": 11.5,
+    "done_label": "Закрыто",
+    "amount_label": "Часов",
+    "source": "data/requests_archive.csv"
+  }
+}

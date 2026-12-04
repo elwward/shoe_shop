@@ -1,0 +1,9 @@
+{
+  "title": "Сервисные обращения",
+  "done_label": "Закрыто",
+  "amount_label": "Часов",
+  "datasets": {
+    "current": "data/requests_current.csv",
+    "archive": "data/requests_archive.csv"
+  }
+}
