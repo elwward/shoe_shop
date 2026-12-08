@@ -1,0 +1,63 @@
+{
+  "product": "Агент проверки готовности рабочего места",
+  "profile": "Учебная система обработки обращений",
+  "generated_at_utc": "2026-12-08T10:14:02+00:00",
+  "mode": "SIMULATION",
+  "scenario": "Системная команда отсутствует",
+  "environment": {
+    "python_version": "3.14.2",
+    "free_disk_mb": 661506.0,
+    "data_dir_writable": true,
+    "data_directory": "C:\\Users\\sofia\\AppData\\Local\\ReadinessAgent",
+    "required_command": "cmd.exe",
+    "command_present": false,
+    "os_family": "Windows",
+    "os_version": "11",
+    "architecture": "x86_64"
+  },
+  "checks": [
+    {
+      "id": "os",
+      "status": "PASS",
+      "expected": "Windows, Linux",
+      "actual": "Windows",
+      "message": "Семейство ОС поддерживается"
+    },
+    {
+      "id": "architecture",
+      "status": "PASS",
+      "expected": "x86_64, arm64",
+      "actual": "x86_64",
+      "message": "Архитектура поддерживается"
+    },
+    {
+      "id": "python_version",
+      "status": "PASS",
+      "expected": "не ниже 3.10",
+      "actual": "3.14.2",
+      "message": "Версия Python соответствует требованию"
+    },
+    {
+      "id": "disk_space",
+      "status": "PASS",
+      "expected": "не менее 300 МБ",
+      "actual": "661506.0 МБ",
+      "message": "Достаточно свободного места на диске"
+    },
+    {
+      "id": "data_dir_access",
+      "status": "PASS",
+      "expected": "каталог доступен для записи",
+      "actual": "C:\\Users\\sofia\\AppData\\Local\\ReadinessAgent",
+      "message": "Право записи в пользовательский каталог подтверждено"
+    },
+    {
+      "id": "command",
+      "status": "FAIL",
+      "expected": "команда cmd.exe доступна",
+      "actual": "cmd.exe",
+      "message": "Системная команда не найдена"
+    }
+  ],
+  "conclusion": "NOT_READY"
+}

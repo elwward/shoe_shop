@@ -1,0 +1,63 @@
+{
+  "product": "Агент проверки готовности рабочего места",
+  "profile": "Учебная система обработки обращений",
+  "generated_at_utc": "2026-12-08T10:14:32+00:00",
+  "mode": "SIMULATION",
+  "scenario": "Системная команда отсутствует",
+  "environment": {
+    "python_version": "3.12.3",
+    "free_disk_mb": 975781.4,
+    "data_dir_writable": true,
+    "data_directory": "/home/elw/.local/share/readiness_agent",
+    "required_command": "sh",
+    "command_present": false,
+    "os_family": "Linux",
+    "os_version": "Ubuntu 24.04.3 LTS",
+    "architecture": "x86_64"
+  },
+  "checks": [
+    {
+      "id": "os",
+      "status": "PASS",
+      "expected": "Windows, Linux",
+      "actual": "Linux",
+      "message": "Семейство ОС поддерживается"
+    },
+    {
+      "id": "architecture",
+      "status": "PASS",
+      "expected": "x86_64, arm64",
+      "actual": "x86_64",
+      "message": "Архитектура поддерживается"
+    },
+    {
+      "id": "python_version",
+      "status": "PASS",
+      "expected": "не ниже 3.10",
+      "actual": "3.12.3",
+      "message": "Версия Python соответствует требованию"
+    },
+    {
+      "id": "disk_space",
+      "status": "PASS",
+      "expected": "не менее 300 МБ",
+      "actual": "975781.4 МБ",
+      "message": "Достаточно свободного места на диске"
+    },
+    {
+      "id": "data_dir_access",
+      "status": "PASS",
+      "expected": "каталог доступен для записи",
+      "actual": "/home/elw/.local/share/readiness_agent",
+      "message": "Право записи в пользовательский каталог подтверждено"
+    },
+    {
+      "id": "command",
+      "status": "FAIL",
+      "expected": "команда sh доступна",
+      "actual": "sh",
+      "message": "Системная команда не найдена"
+    }
+  ],
+  "conclusion": "NOT_READY"
+}
