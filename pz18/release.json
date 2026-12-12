@@ -1,0 +1,19 @@
+{
+  "product": "Агент проверки готовности рабочего места",
+  "slug": "workplace-agent",
+  "version": "1.1.0",
+  "base_version": "1.0.0",
+  "entry_point": "main.py",
+  "minimum_python": "3.10",
+  "supported_os": ["Windows", "Linux"],
+  "include": [
+    "main.py",
+    "app",
+    "profiles",
+    "scenarios",
+    "README.md",
+    "CHANGELOG.md",
+    "RELEASE_NOTES.md",
+    "release.json"
+  ]
+}
